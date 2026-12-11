@@ -14,6 +14,7 @@ I'm finishing my M.S. in Data Science at Boston University. Most of my work is a
 - [AI agent evaluation sandbox](https://github.com/astikatyagi1/broadbox-starter): BroadBox Hackathon at the Broad Institute (1st place, Best Sandbox)
 - [FDA device complaints & recalls](https://github.com/BU-Spark/dd4g-muckrock): deduplicated 45.5M FDA reports on BU's computing cluster
 - [Heat pump adoption in Massachusetts](https://github.com/astikatyagi1/ma-heatpump-geospatial-analysis): combined Mass Save, Census, and weather data across 351 towns, and ran 2,660 building simulations to estimate the impact on the power grid
+  
 **Tools I use a lot:** Python, SQL, PyTorch, Hugging Face (TRL, PEFT), DSPy, Databricks, Pandas
 
 📫 [LinkedIn](https://www.linkedin.com/in/astikatyagi) · astika.tyagi1006@gmail.com
